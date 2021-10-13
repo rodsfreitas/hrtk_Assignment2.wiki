@@ -1,0 +1,1 @@
+This is the HRTK group, formed by Henrique, Rodrigo, Tong and Kenny. We've met in the beginning of 2021's Fall, studying at Douglas College and taking the CSIS 3275 course.
