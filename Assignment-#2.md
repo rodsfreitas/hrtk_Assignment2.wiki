@@ -18,6 +18,6 @@ Tong
 3. 
 
 Kenny
-1.
-2. 
-3. 
+1. The most challenging part was dealing with Eclipse
+2. The use of git and how to solve conflicts
+3. It will be nice to have more explanation about model, view, controller
