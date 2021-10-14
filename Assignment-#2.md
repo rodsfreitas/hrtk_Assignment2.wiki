@@ -13,9 +13,9 @@ Rodrigo
 3. 
 
 Tong
-1. 
-2. 
-3. 
+1. Git flow, including cloning to local at the very beginning, making changes among local branches, pushing back to origin, fetching from origin, and many more operations.
+2. Still git flow, which is tricky and can be messy (e.g code merging).
+3. With more introduction about usage of git commands
 
 Kenny
 1. The most challenging part was dealing with Eclipse
