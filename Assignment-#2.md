@@ -8,9 +8,9 @@ Henrique
 3. Being able to reuse the structure for the Project.
 
 Rodrigo
-1. 
-2. 
-3. 
+1. Coordinating the develop and release branches using git flow and github. We should stick with the pull
+2. Thymeleaf and Heroku
+3. The git flow with github is not great. I would keep the Pull Request flow; teach how to use git cherry-pick and git rebase
 
 Tong
 1. Git flow, including cloning to local at the very beginning, making changes among local branches, pushing back to origin, fetching from origin, and many more operations.
